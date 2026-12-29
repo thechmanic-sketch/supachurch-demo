@@ -22,3 +22,12 @@
 @media(prefers-reduced-motion:no-preference){.hp-eye{animation:hpblink 5s infinite}@keyframes hpblink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}.hp-panel{animation:hpup .3s cubic-bezier(.16,1,.3,1)}@keyframes hpup{from{transform:translateY(24px)}}}
 @media(max-width:600px){.hp-bot{right:12px;bottom:12px}.hp-open{padding:6px;min-height:0}.hp-open>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hp-open svg{width:52px;height:52px}}
 .hp-bot :focus-visible,.hp-dialog :focus-visible{outline:3px solid #FFBE2E;outline-offset:2px}
+
+/* The fuller chat window */
+.hp-panel{height:min(680px,calc(100dvh - 40px))}.hp-bot.wide .hp-panel{width:min(760px,calc(100vw - 28px));height:calc(100dvh - 40px)}
+.hp-panel header{flex-wrap:wrap}.hp-tools{margin-left:auto;display:flex;gap:2px}.hp-tools button{margin:0;background:none;border:0;color:inherit;font:inherit;font-size:15px;font-weight:650;min-height:44px;padding:0 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.hp-tools [aria-pressed=true]{color:#FFBE2E}
+.hp-line{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#FFBE2E;color:#1E1147;font-weight:650;font-size:15px;padding:0 14px}.hp-line a{color:inherit;min-height:44px;display:flex;align-items:center}
+.hp-log .m{max-width:90%;display:flex;flex-direction:column;align-items:flex-start}.hp-log .m.me{align-self:flex-end}.hp-log .m.bot,.hp-log .m.me{background:none;padding:0;border-radius:0}.hp-log .m p{max-width:100%}.hp-log .m.bot p{background:var(--h-soft,#F1EFF8);color:#1b1630;border-bottom-left-radius:3px}.hp-log .m.me p{background:var(--h-main);color:#fff;border-bottom-right-radius:3px}
+.hp-hear{font:inherit;font-size:15px;font-weight:650;background:none;border:0;color:var(--h-main);text-decoration:underline;text-underline-offset:3px;min-height:36px;padding:0 6px;cursor:pointer}
+.hp-quick{max-height:150px;overflow:auto;flex:none}.hp-quick a{font:inherit;font-weight:600;min-height:44px;padding:6px 14px;display:inline-flex;align-items:center;background:#FFBE2E;color:#1E1147;border-radius:22px;text-decoration:none}
+@media(max-width:600px){.hp-panel{height:calc(100dvh - 90px)}.hp-panel header div:not(.hp-tools){flex:1}.hp-tools{width:100%;margin:0;justify-content:space-between}.hp-panel header{padding-bottom:2px}}
